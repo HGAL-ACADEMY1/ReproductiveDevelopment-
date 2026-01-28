@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductive Development Lecture</title>
+    <!-- Google Fonts: Merriweather for text, Inter for UI elements -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN for single file portability) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom Design Tokens */
+        :root {
+            --bg-color: #111b21; /* WhatsApp Dark Hex */
+            --text-color: #e9edef;
+            --accent-green: #00a884;
+            --accent-blue: #53bdeb;
+            --accent-pink: #ff789e;
+            --pop-duration: 0.6s;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Merriweather', serif;
+            line-height: 1.8; /* Generous line spacing */
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Typography Override */
+        .lecture-text {
+            font-size: 26px; /* As requested */
+            font-weight: 300;
+        }
+        
+        strong {
+            font-weight: 900;
+            color: #fff;
+        }
+
+        /* Scroll Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 100;
+        }
+
+        #progress-bar {
+            height: 100%;
+            background: var(--accent-green);
+            width: 0%;
+            transition: width 0.1s ease;
+        }
+
+        /* Scroll Animation Classes */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all var(--pop-duration) cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Button Pulse Animation */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(0, 168, 132, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(0, 168, 132, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 168, 132, 0); }
+        }
+
+        .vip-btn {
+            animation: pulse-glow 2s infinite;
+        }
+
+        /* Smooth scrolling for the whole page */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .lecture-text {
+                font-size: 20px; /* Slightly smaller on mobile for fit */
+                line-height: 1.6;
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Progress Bar -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Header / Logo Area -->
+    <header class="w-full flex justify-center py-10 reveal-on-scroll">
+        <img 
+            src="https://i.imgur.com/eP0BFrd.png" 
+            alt="HGAL Academy Logo" 
+            style="max-width: 300px; width: 80%; height: auto;"
+            class="drop-shadow-lg"
+        >
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-3xl mx-auto px-6 pb-20">
+        
+        <!-- Intro / Intra-Uterine -->
+        <article class="lecture-text space-y-10 text-gray-200">
+
+            <p class="reveal-on-scroll">
+                Hello there! 👋 Welcome to today's class. I'm so excited to take you on a journey through how our bodies grow, right from the very beginning.
+            </p>
+
+            <p class="reveal-on-scroll">
+                Today, we are going to look at <span class="text-blue-300 font-bold">Reproductive Development</span>. It sounds like a big topic, but we are going to break it down so it makes perfect sense. Ready? Let's go! 🚀
+            </p>
+
+            <h2 class="text-3xl font-bold text-white mt-12 mb-6 reveal-on-scroll">Intra-Uterine Development 🤰</h2>
+
+            <p class="reveal-on-scroll">
+                First, let's talk about what happens before a baby is even born. Did you know that whether a baby is a boy or a girl is decided the <strong>exact moment</strong> life starts? 😲
+            </p>
+
+            <p class="reveal-on-scroll">
+                It’s determined by the chromosome information inside the egg (ovum) and the sperm that join together. This happens at conception.
+            </p>
+
+            <p class="reveal-on-scroll">
+                Now, let's learn a new word: <strong>Gonad</strong>. A gonad is just a fancy name for the body organ that produces the cells needed to make babies later in life.
+            </p>
+
+            <ul class="list-none space-y-4 reveal-on-scroll pl-4 border-l-4 border-gray-600">
+                <li>🚺 In females, the gonads are the <strong>ovaries</strong>.</li>
+                <li>🚹 In males, the gonads are the <strong>testes</strong>.</li>
+            </ul>
+
+            <p class="reveal-on-scroll">
+                Here is the interesting part: At about <strong>Week 5</strong> inside the womb, the baby has "primitive gonadal tissue." This means the tissue is there, but it hasn't decided what to be yet! 🤔
+            </p>
+
+            <p class="reveal-on-scroll">
+                In both boys and girls at this stage, two special tubes (ducts) are present:
+                <br>1. The <strong>mesonephric</strong> duct.
+                <br>2. The <strong>para-mesonephric</strong> duct.
+            </p>
+
+            <p class="reveal-on-scroll">
+                Okay, let's move on to what happens at <strong>Week 7 or 8</strong>. 🗓️
+            </p>
+
+            <p class="reveal-on-scroll">
+                If the baby is chromosomally male, that early tissue turns into primitive <strong>testes</strong> and starts making a very important hormone called <span class="text-blue-300 font-bold">testosterone</span>.
+            </p>
+
+            <p class="reveal-on-scroll">
+                Because of this testosterone, the mesonephric duct starts building the male organs, and the other duct disappears. 🛠️
+            </p>
+
+            <p class="reveal-on-scroll">
+                However, if testosterone is <strong>not</strong> present by Week 10, nature takes a different path! The tissue turns into <strong>ovaries</strong>, and the para-mesonephric ducts turn into female organs. 🌸
+            </p>
+
+            <p class="reveal-on-scroll">
+                Fun fact: By this stage, all the cells that will ever become eggs in a woman's life (oocytes) are already formed in those tiny ovaries! (MacKay, 2009).
+            </p>
+
+            <p class="reveal-on-scroll">
+                Let's dive into what happens at <strong>Week 12</strong>. This is when the external parts we can see start to form.
+            </p>
+
+            <p class="reveal-on-scroll">
+                In males, thanks to testosterone, the tissue grows longer to form a penis. 🍆 The fold underneath closes up to form the tube for pee (urethra).
+            </p>
+
+            <p class="reveal-on-scroll">
+                In females, because there is no testosterone, that fold stays open and becomes the labia minora. Also, the tissue that becomes the scrotum in boys becomes the labia majora in girls. It's like the same building materials are used differently! 🏗️
+            </p>
+
+            <p class="reveal-on-scroll">
+                ⚠️ <strong>Important Note:</strong> If something interrupts the testosterone in a male baby, he might be born looking female. Or, if a pregnant mother takes testosterone or produces too much of it, a female baby might be born looking male (Torrensani & Biason-Lauber, 2007).
+            </p>
+
+            <p class="reveal-on-scroll text-gray-400 italic">
+                Okay, that covers the baby stage. Let's fast forward to growing up! ⏩
+            </p>
+
+            <h2 class="text-3xl font-bold text-white mt-12 mb-6 reveal-on-scroll">Pubertal Development 🏃‍♂️🏃‍♀️</h2>
+
+            <p class="reveal-on-scroll">
+                Puberty! It's a huge stage in every child's life. It changes how you look and how you feel. Doctors get asked about this a lot because parents want to know if their child is growing normally.
+            </p>
+
+            <p class="reveal-on-scroll">
+                So, what actually is Puberty? 🤷‍♂️
+            </p>
+
+            <p class="reveal-on-scroll">
+                It is the time when a child becomes a young adult. It involves:
+                <br>1. Making reproductive cells (gametogenesis).
+                <br>2. Releasing hormones.
+                <br>3. Developing "secondary sexual characteristics" (we will get to those soon!).
+            </p>
+
+            <p class="reveal-on-scroll">
+                You might hear the word "Adolescence" too. It basically means the same thing as puberty, but "Adolescence" usually includes the changes in your mind, feelings, and social life too. 🧠❤️
+            </p>
+
+            <p class="reveal-on-scroll">
+                Let's learn some specific scientific words for these changes. Don't worry, I'll explain them! 🤓
+            </p>
+
+            <ul class="reveal-on-scroll space-y-4">
+                <li><span class="text-pink-300 font-bold">Thelarche:</span> The start of breast development (caused by estrogen).</li>
+                <li><span class="text-blue-300 font-bold">Pubarche:</span> The start of hair growth down there (sexual hair), caused by androgen.</li>
+                <li><span class="text-pink-300 font-bold">Menarche:</span> The very first period (menses) for girls. 🩸</li>
+                <li><span class="text-blue-300 font-bold">Spermarche:</span> The first appearance of sperm for boys. 🏊</li>
+                <li><span class="text-green-300 font-bold">Gonadarche:</span> When the gonads wake up and start working hard to make hormones.</li>
+                <li><span class="text-yellow-300 font-bold">Adrenarche:</span> When the adrenal glands start making androgen (which helps with hair growth).</li>
+            </ul>
+
+            <p class="reveal-on-scroll">
+                Now that we understand the definitions, let's talk about the control center behind all this! 🕹️
+            </p>
+
+            <h2 class="text-3xl font-bold text-white mt-12 mb-6 reveal-on-scroll">The Hormonal Axes (The Master Plan) 📉</h2>
+
+            <p class="reveal-on-scroll">
+                We call this the <strong>Hypothalamic-Pituitary-Gonadal (HPG) Axis</strong>. It sounds complex, but think of it like a relay race where messages are passed along a chain. 🏃💨
+            </p>
+
+            <p class="reveal-on-scroll">
+                Here is how it works:
+            </p>
+
+            <ol class="reveal-on-scroll list-decimal list-inside space-y-4 text-gray-300">
+                <li>There are special neurons in a part of the brain called the <strong>Hypothalamus</strong>. They release a starter signal called <strong>GnRH</strong> (Gonadotropin-Releasing Hormone). They release this in pulses, like a heartbeat. 💓</li>
+                <li>This signal hits the <strong>Pituitary Gland</strong>.</li>
+                <li>The Pituitary Gland then releases two runners: <strong>LH</strong> (Luteinizing Hormone) and <strong>FSH</strong> (Follicle-Stimulating Hormone).</li>
+            </ol>
+
+            <p class="reveal-on-scroll">
+                So, what do LH and FSH do? 🤔
+            </p>
+
+            <p class="reveal-on-scroll">
+                <strong>LH</strong> acts on the "interstitial cells" of the gonads. In boys, these are Leydig cells (to make testosterone). In girls, these are theca cells.
+            </p>
+
+            <p class="reveal-on-scroll">
+                <strong>FSH</strong> acts on the tubes and follicles. It helps make estrogen and the actual eggs or sperm.
+            </p>
+
+            <p class="reveal-on-scroll">
+                These parts of the body talk to each other to make sure everything is balanced. It's like a thermostat—if it gets too hot, the heater turns off. This is called "negative feedback." ❄️
+            </p>
+
+            <p class="reveal-on-scroll">
+                At this point, it’s important to consider <strong>when</strong> this system is active.
+            </p>
+
+            <p class="reveal-on-scroll">
+                The HPG axis is actually busy in three stages:
+                <br>1. When you are a fetus.
+                <br>2. When you are a newborn baby (we call this "minipuberty of the newborn").
+                <br>3. When you are an adult.
+            </p>
+
+            <p class="reveal-on-scroll">
+                In between, during childhood, this system goes to sleep 😴. It's dormant. It wakes up again just before puberty starts!
+            </p>
+
+            <p class="reveal-on-scroll">
+                Let's now dive into the <strong>Hormonal Changes of Normal Puberty</strong>.
+            </p>
+
+            <p class="reveal-on-scroll">
+                The very first sign that puberty is starting is happening while you sleep! 💤
+            </p>
+
+            <p class="reveal-on-scroll">
+                The pituitary gland starts releasing LH in pulses <strong>at night</strong>.
+            </p>
+
+            <p class="reveal-on-scroll">
+                For girls, estrogen peaks in the middle of the day. For boys, testosterone peaks during sleep. As puberty goes on, these hormones start being released during the day too, until you are an adult and the levels are steady.
+            </p>
+
+            <p class="reveal-on-scroll">
+                These hormones make things grow! 🌱
+            </p>
+
+            <p class="reveal-on-scroll">
+                Estrogen works on female parts (uterus, breasts). Androgen works on male parts (hair, voice). Both of them cause the "growth spurt" (getting taller fast!).
+            </p>
+
+            <p class="reveal-on-scroll">
+                Here is an interesting difference:
+                <br>💪 <strong>Androgen</strong> builds muscle and makes bones wider (like the voice box getting bigger).
+                <br>🦴 <strong>Estrogen</strong> helps bones finish growing (epiphyseal fusion) and decides where fat goes on the body (hips vs. belly).
+            </p>
+
+            <p class="reveal-on-scroll">
+                Next, we’ll look at the <strong>Menstrual Cycle</strong>. 🗓️
+            </p>
+
+            <p class="reveal-on-scroll">
+                The goal of the cycle is to pick one egg and get it ready for a baby. A normal cycle is about 28 days and has two parts:
+            </p>
+
+            <p class="reveal-on-scroll">
+                1. <strong>The Follicular Phase:</strong> Starts with your period. Ends when the egg is released (Ovulation). This is triggered by a surge of LH.
+            </p>
+
+            <p class="reveal-on-scroll">
+                2. <strong>The Luteal Phase:</strong> After the egg leaves, the empty shell (corpus luteum) makes progesterone to get the uterus ready for a baby. If there is no baby, the hormones drop, and the lining sheds. That's the menstrual flow.
+            </p>
+
+            <p class="reveal-on-scroll">
+                ⚠️ <strong>Doctor's Note:</strong> Testing these hormones in kids is tricky! Regular tests aren't sensitive enough. Doctors often need special "platform assays" or tests where they stimulate the system with GnRH to see if puberty has really started.
+            </p>
+
+            <p class="reveal-on-scroll">
+                Okay, let's move on to the things we can actually see! 👀
+            </p>
+
+            <h2 class="text-3xl font-bold text-white mt-12 mb-6 reveal-on-scroll">Secondary Sex Characteristics 🧔👩</h2>
+
+            <p class="reveal-on-scroll">
+                These are the changes that happen to your body that aren't the actual reproductive organs. Before puberty, boys and girls have similar body shapes. But then, hormones kick in!
+            </p>
+
+            <h3 class="text-2xl font-bold text-blue-300 mt-8 mb-4 reveal-on-scroll">Changes in Males 🚹</h3>
+            
+            <p class="reveal-on-scroll">
+                Testosterone is the boss here. It converts into something called DHT in the skin. Here is what happens:
+            </p>
+
+            <ul class="reveal-on-scroll space-y-2 list-disc list-inside pl-4 text-gray-300">
+                <li>Muscles get bigger (especially thigh muscles in front). 💪</li>
+                <li>Voice box (Adam's apple) gets bigger, making the voice deep. 🗣️</li>
+                <li>Hair grows on the face, chest, stomach, and underarms.</li>
+                <li>Ironically, it can make you lose hair on your head later! 👴</li>
+                <li>Shoulders get broader than hips.</li>
+                <li>Skin gets rougher and oilier (hello, acne!). 🌋</li>
+                <li>Hands, feet, and nose get larger.</li>
+                <li>Height increases (men are taller on average because their bones stop growing later than women).</li>
+            </ul>
+
+            <h3 class="text-2xl font-bold text-pink-300 mt-8 mb-4 reveal-on-scroll">Changes in Females 🚺</h3>
+
+            <p class="reveal-on-scroll">
+                Estrogen is the main driver here. It changes the body shape to prepare for carrying a baby.
+            </p>
+
+            <ul class="reveal-on-scroll space-y-2 list-disc list-inside pl-4 text-gray-300">
+                <li>Breasts develop and nipples stand out.</li>
+                <li>Hips get wider (wider than shoulders usually).</li>
+                <li>Fat moves to the buttocks, thighs, and hips.</li>
+                <li>Hair grows under arms and in the pubic area.</li>
+                <li>Elbows can bend back a little further (hyperextend) than men's.</li>
+                <li>The face stays rounder. 😊</li>
+                <li>The waist gets smaller compared to the hips.</li>
+            </ul>
+
+            <p class="reveal-on-scroll mt-10">
+                And that, my friend, is the story of how we develop from a tiny cell into a grown-up adult! It's an amazing process, isn't it? ✨
+            </p>
+            
+            <div class="w-full h-px bg-gray-700 my-10 reveal-on-scroll"></div>
+
+            <!-- VIP Notice Section - Continuous Flow -->
+            <div class="reveal-on-scroll pb-10">
+                <p class="text-xl font-semibold text-yellow-100 mb-4">
+                    🎁 Psst! Before you go...
+                </p>
+                <p class="mb-6">
+                    Join our <strong>VIP</strong> if you're yet to, for more study materials and other bonuses (worth <span class="text-green-400 font-bold">#115,000</span>).
+                </p>
+                <p class="mb-4">
+                    For more details click below 👇
+                </p>
+                
+                <div class="flex justify-start mt-6">
+                    <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="vip-btn bg-[#00a884] hover:bg-[#008f6f] text-white font-bold py-4 px-8 rounded-full text-lg transition-transform transform hover:scale-105 shadow-lg inline-flex items-center gap-2 no-underline">
+                        Click Here 🔗
+                    </a>
+                </div>
+            </div>
+
+        </article>
+    </main>
+
+    <script>
+        // Scroll Progress Bar Logic
+        window.addEventListener('scroll', () => {
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (scrollTop / scrollHeight) * 100;
+            document.getElementById('progress-bar').style.width = scrolled + '%';
+        });
+
+        // Intersection Observer for "Pop" effect
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    // Optional: Stop observing once revealed to keep it visible
+                    // observer.unobserve(entry.target); 
+                } else {
+                    // Optional: Remove class to re-animate when scrolling back up
+                    // entry.target.classList.remove('is-visible'); 
+                }
+            });
+        }, observerOptions);
+
+        const elementsToReveal = document.querySelectorAll('.reveal-on-scroll');
+        elementsToReveal.forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+              </html>
